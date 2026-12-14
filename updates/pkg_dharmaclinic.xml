@@ -6,12 +6,12 @@
 		<element>pkg_dharmaclinic</element>
 		<type>package</type>
 		<client>site</client>
-		<version>0.2.4</version>
-		<infourl title="Dharma Clinic 0.2.4">https://github.com/shivayanamahom/dharma-clinic-updates/releases/tag/v0.2.4</infourl>
+		<version>0.2.5</version>
+		<infourl title="Dharma Clinic 0.2.5">https://github.com/shivayanamahom/dharma-clinic-updates/releases/tag/v0.2.5</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/shivayanamahom/dharma-clinic-updates/releases/download/v0.2.4/pkg_dharmaclinic-0.2.4.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/shivayanamahom/dharma-clinic-updates/releases/download/v0.2.5/pkg_dharmaclinic-0.2.5.zip</downloadurl>
 		</downloads>
-		<sha256>690dd1f8a0946794b7cff02a7b5989fe0dd4baabd8168bc9c17d5bbb9a1ebd3c</sha256>
+		<sha256>1643381af2c3b334f4e603dbbc261bf2723ebae694936bd2002a404b2145d42e</sha256>
 		<tags>
 			<tag>stable</tag>
 		</tags>
